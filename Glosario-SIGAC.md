@@ -19,8 +19,6 @@ En proyectos de dominio específico (como cacao), esto es obligatorio si quieres
 
 C.2 Glosario del Dominio SIGAC
 
-👉 Puedes copiar esto tal cual a GitHub Wiki
-
 A
 
 Acopiadora
